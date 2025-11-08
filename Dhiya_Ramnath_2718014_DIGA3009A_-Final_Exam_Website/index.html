@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incy Wincy Eats - Home</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/homepage.css">
+</head>
+<body>
+    <nav id="main-nav"></nav>
+    
+    <main class="homepage-container">
+        <section class="hero-section">
+            <div class="ingredients-container" id="ingredients-container"></div>
+            
+            <div class="hero-content">
+                <div class="logo-container">
+                    <img src="assets/iwe-logo.png" alt="Incy Wincy Eats">
+                </div>
+                <p class="tagline">a playground for pint-sized culinary cuties on the hunt for tasty inspiration!</p>
+            </div>
+        </section>
+
+        <section class="welcome-section">
+            <div class="welcome-text">
+                <h2 id="welcome-heading">WELCOME!</h2>
+                <p>Hey there, little chef-in-training! Ready to jump into a rainbow of flavors and foodie fun? Check out our gallery for super simple (and super yummy) recipes like gooey desserts or even fizzy, zesty drinks! Our step-by-step guides make it a breeze for chefs of all ages to whip up their very own tasty creations. So lets get our aprons, our sous chefs and get cooking!</p>
+                <button class="cta-button" id="browse-btn">Browse Recipes</button>
+            </div>
+            <div class="welcome-image">
+                <img src="assets/welcome-mix.png" alt="Cooking Board">
+            </div>
+        </section>
+
+        <section class="tastiest-section">
+            <div class="tastiest-content">
+                <div class="tastiest-image">
+                    <img id="featured-image" src="https://via.placeholder.com/400x400?text=Loading..." alt="Featured Recipe">
+                </div>
+                <div class="tastiest-text">
+                    <h3 id="featured-title">Loading...</h3>
+                    <p id="featured-description">Loading recipe...</p>
+                    <button class="cta-button" id="check-it-out-btn">Check It Out</button>
+                </div>
+                <h2 class="tastiest-title">TASTIEST BITES OF THE WEEK</h2>
+            </div>
+        </section>
+
+        <section class="not-sure-section">
+            <div class="pan-container" id="draggable-pan">
+                <img src="assets/empty-pan.png" alt="Empty Pan" class="pan-image empty">
+            </div>
+            <div class="not-sure-text">
+                <h2>NOT SURE WHAT TO MAKE?</h2>
+                <p>Not sure what to whip up? Check this quirky feature where you can pick a card to reveal a random, fun recipe!</p>
+                <button class="cta-button" id="surprise-btn">Surprise Me</button>
+            </div>
+        </section>
+
+        <section class="have-fun-section">
+            <div class="have-fun-content">
+                <h2>HAPPY COOKING, LITTLE CHEFS!</h2>
+                <div class="cake-container">
+                    <div class="stars-container" id="stars-container"></div>
+                    <img src="assets/cake.png" alt="Celebration Cake" class="cake-image" id="cake-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="footer-section">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/iwe-logo.png" alt="Incy Wincy Eats">
+                    <p>© 2025 Incy Wincy Eats. All Rights Reserved.<br>All recipes require adult supervision.</p>
+                </div>
+                <div class="footer-notes">
+                    <h4>IMPORTANT NOTES:</h4>
+                    <ul>
+                        <li>Always check for food allergies before cooking</li>
+                        <li>Adult supervision required for all recipes</li>
+                        <li>Nutritional information is approximate</li>
+                    </ul>
+                </div>
+                <div class="footer-references">
+                    <h4>REFERENCES</h4>
+                    <p>Recipe data and nutrition info and images from Spoonacular API</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button id="back-to-top" class="back-to-top">↑</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Draggable.min.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/homepage.js"></script>
+</body>
+</html>
